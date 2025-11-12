@@ -1,0 +1,237 @@
+drug_name,category
+Tylenol,Analgesic
+Paracetamol,Analgesic
+Ibuprofen,NSAID
+Amoxicillin,Antibiotic
+Aspirin,NSAID
+Cetirizine,Antihistamine
+Prednisolone,Corticosteroid
+Metformin,Antidiabetic
+Omeprazole,Antacid
+Atorvastatin,Lipid-Lowering Agent
+Simvastatin,Lipid-Lowering Agent
+Losartan,Antihypertensive
+Amlodipine,Antihypertensive
+Hydrochlorothiazide,Diuretic
+Furosemide,Diuretic
+Gabapentin,Anticonvulsant
+Sertraline,Antidepressant
+Citalopram,Antidepressant
+Escitalopram,Antidepressant
+Clonazepam,Anxiolytic
+Diazepam,Anxiolytic
+Paracetamol_21,Analgesic
+Ibuprofen_22,NSAID
+Amoxicillin_23,Antibiotic
+Aspirin_24,NSAID
+Cetirizine_25,Antihistamine
+Prednisolone_26,Corticosteroid
+Metformin_27,Antidiabetic
+Omeprazole_28,Antacid
+Atorvastatin_29,Lipid-Lowering Agent
+Simvastatin_30,Lipid-Lowering Agent
+Losartan_31,Antihypertensive
+Amlodipine_32,Antihypertensive
+Hydrochlorothiazide_33,Diuretic
+Furosemide_34,Diuretic
+Gabapentin_35,Anticonvulsant
+Sertraline_36,Antidepressant
+Citalopram_37,Antidepressant
+Escitalopram_38,Antidepressant
+Clonazepam_39,Anxiolytic
+Diazepam_40,Anxiolytic
+Paracetamol_41,Analgesic
+Ibuprofen_42,NSAID
+Amoxicillin_43,Antibiotic
+Aspirin_44,NSAID
+Cetirizine_45,Antihistamine
+Prednisolone_46,Corticosteroid
+Metformin_47,Antidiabetic
+Omeprazole_48,Antacid
+Atorvastatin_49,Lipid-Lowering Agent
+Simvastatin_50,Lipid-Lowering Agent
+Losartan_51,Antihypertensive
+Amlodipine_52,Antihypertensive
+Hydrochlorothiazide_53,Diuretic
+Furosemide_54,Diuretic
+Gabapentin_55,Anticonvulsant
+Sertraline_56,Antidepressant
+Citalopram_57,Antidepressant
+Escitalopram_58,Antidepressant
+Clonazepam_59,Anxiolytic
+Diazepam_60,Anxiolytic
+Paracetamol_61,Analgesic
+Ibuprofen_62,NSAID
+Amoxicillin_63,Antibiotic
+Aspirin_64,NSAID
+Cetirizine_65,Antihistamine
+Prednisolone_66,Corticosteroid
+Metformin_67,Antidiabetic
+Omeprazole_68,Antacid
+Atorvastatin_69,Lipid-Lowering Agent
+Simvastatin_70,Lipid-Lowering Agent
+Losartan_71,Antihypertensive
+Amlodipine_72,Antihypertensive
+Hydrochlorothiazide_73,Diuretic
+Furosemide_74,Diuretic
+Gabapentin_75,Anticonvulsant
+Sertraline_76,Antidepressant
+Citalopram_77,Antidepressant
+Escitalopram_78,Antidepressant
+Clonazepam_79,Anxiolytic
+Diazepam_80,Anxiolytic
+Paracetamol_81,Analgesic
+Ibuprofen_82,NSAID
+Amoxicillin_83,Antibiotic
+Aspirin_84,NSAID
+Cetirizine_85,Antihistamine
+Prednisolone_86,Corticosteroid
+Metformin_87,Antidiabetic
+Omeprazole_88,Antacid
+Atorvastatin_89,Lipid-Lowering Agent
+Simvastatin_90,Lipid-Lowering Agent
+Losartan_91,Antihypertensive
+Amlodipine_92,Antihypertensive
+Hydrochlorothiazide_93,Diuretic
+Furosemide_94,Diuretic
+Gabapentin_95,Anticonvulsant
+Sertraline_96,Antidepressant
+Citalopram_97,Antidepressant
+Escitalopram_98,Antidepressant
+Clonazepam_99,Anxiolytic
+Diazepam_100,Anxiolytic
+Paracetamol_101,Analgesic
+Ibuprofen_102,NSAID
+Amoxicillin_103,Antibiotic
+Aspirin_104,NSAID
+Cetirizine_105,Antihistamine
+Prednisolone_106,Corticosteroid
+Metformin_107,Antidiabetic
+Omeprazole_108,Antacid
+Atorvastatin_109,Lipid-Lowering Agent
+Simvastatin_110,Lipid-Lowering Agent
+Losartan_111,Antihypertensive
+Amlodipine_112,Antihypertensive
+Hydrochlorothiazide_113,Diuretic
+Furosemide_114,Diuretic
+Gabapentin_115,Anticonvulsant
+Sertraline_116,Antidepressant
+Citalopram_117,Antidepressant
+Escitalopram_118,Antidepressant
+Clonazepam_119,Anxiolytic
+Diazepam_120,Anxiolytic
+Paracetamol_121,Analgesic
+Ibuprofen_122,NSAID
+Amoxicillin_123,Antibiotic
+Aspirin_124,NSAID
+Cetirizine_125,Antihistamine
+Prednisolone_126,Corticosteroid
+Metformin_127,Antidiabetic
+Omeprazole_128,Antacid
+Atorvastatin_129,Lipid-Lowering Agent
+Simvastatin_130,Lipid-Lowering Agent
+Losartan_131,Antihypertensive
+Amlodipine_132,Antihypertensive
+Hydrochlorothiazide_133,Diuretic
+Furosemide_134,Diuretic
+Gabapentin_135,Anticonvulsant
+Sertraline_136,Antidepressant
+Citalopram_137,Antidepressant
+Escitalopram_138,Antidepressant
+Clonazepam_139,Anxiolytic
+Diazepam_140,Anxiolytic
+Paracetamol_141,Analgesic
+Ibuprofen_142,NSAID
+Amoxicillin_143,Antibiotic
+Aspirin_144,NSAID
+Cetirizine_145,Antihistamine
+Prednisolone_146,Corticosteroid
+Metformin_147,Antidiabetic
+Omeprazole_148,Antacid
+Atorvastatin_149,Lipid-Lowering Agent
+Simvastatin_150,Lipid-Lowering Agent
+Losartan_151,Antihypertensive
+Amlodipine_152,Antihypertensive
+Hydrochlorothiazide_153,Diuretic
+Furosemide_154,Diuretic
+Gabapentin_155,Anticonvulsant
+Sertraline_156,Antidepressant
+Citalopram_157,Antidepressant
+Escitalopram_158,Antidepressant
+Clonazepam_159,Anxiolytic
+Diazepam_160,Anxiolytic
+Paracetamol_161,Analgesic
+Ibuprofen_162,NSAID
+Amoxicillin_163,Antibiotic
+Aspirin_164,NSAID
+Cetirizine_165,Antihistamine
+Prednisolone_166,Corticosteroid
+Metformin_167,Antidiabetic
+Omeprazole_168,Antacid
+Atorvastatin_169,Lipid-Lowering Agent
+Simvastatin_170,Lipid-Lowering Agent
+Losartan_171,Antihypertensive
+Amlodipine_172,Antihypertensive
+Hydrochlorothiazide_173,Diuretic
+Furosemide_174,Diuretic
+Gabapentin_175,Anticonvulsant
+Sertraline_176,Antidepressant
+Citalopram_177,Antidepressant
+Escitalopram_178,Antidepressant
+Clonazepam_179,Anxiolytic
+Diazepam_180,Anxiolytic
+Paracetamol_181,Analgesic
+Ibuprofen_182,NSAID
+Amoxicillin_183,Antibiotic
+Aspirin_184,NSAID
+Cetirizine_185,Antihistamine
+Prednisolone_186,Corticosteroid
+Metformin_187,Antidiabetic
+Omeprazole_188,Antacid
+Atorvastatin_189,Lipid-Lowering Agent
+Simvastatin_190,Lipid-Lowering Agent
+Losartan_191,Antihypertensive
+Amlodipine_192,Antihypertensive
+Hydrochlorothiazide_193,Diuretic
+Furosemide_194,Diuretic
+Gabapentin_195,Anticonvulsant
+Sertraline_196,Antidepressant
+Citalopram_197,Antidepressant
+Escitalopram_198,Antidepressant
+Clonazepam_199,Anxiolytic
+Diazepam_200,Anxiolytic
+Paracetamol_201,Analgesic
+Ibuprofen_202,NSAID
+Amoxicillin_203,Antibiotic
+Aspirin_204,NSAID
+Cetirizine_205,Antihistamine
+Prednisolone_206,Corticosteroid
+Metformin_207,Antidiabetic
+Omeprazole_208,Antacid
+Atorvastatin_209,Lipid-Lowering Agent
+Simvastatin_210,Lipid-Lowering Agent
+Losartan_211,Antihypertensive
+Amlodipine_212,Antihypertensive
+Hydrochlorothiazide_213,Diuretic
+Furosemide_214,Diuretic
+Gabapentin_215,Anticonvulsant
+Sertraline_216,Antidepressant
+Citalopram_217,Antidepressant
+Escitalopram_218,Antidepressant
+Clonazepam_219,Anxiolytic
+Diazepam_220,Anxiolytic
+Paracetamol_221,Analgesic
+Ibuprofen_222,NSAID
+Amoxicillin_223,Antibiotic
+Aspirin_224,NSAID
+Cetirizine_225,Antihistamine
+Prednisolone_226,Corticosteroid
+Metformin_227,Antidiabetic
+Omeprazole_228,Antacid
+Atorvastatin_229,Lipid-Lowering Agent
+Simvastatin_230,Lipid-Lowering Agent
+Losartan_231,Antihypertensive
+Amlodipine_232,Antihypertensive
+Hydrochlorothiazide_233,Diuretic
+Furosemide_234,Diuretic
+Gabapentin_235,Anti_
